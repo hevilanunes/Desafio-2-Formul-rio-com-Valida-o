@@ -1,0 +1,137 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e;
+    padding: 30px;
+}
+
+/* ÁREA PRINCIPAL */
+main {
+    display: flex;
+    max-width: 1000px;
+    min-height: 640px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+/* FORMULÁRIO */
+.formulario {
+    width: 50%;
+    padding: 45px 40px;
+    background-color: #ffffff;
+}
+
+h1 {
+    font-size: 22px;
+    color: #292929;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* CAMPOS */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-size: 12px;
+    color: #555555;
+    margin-bottom: 7px;
+}
+
+form input:not([type="checkbox"]),
+form select {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 18px;
+    background-color: white;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #263da5;
+}
+
+/* CHECKBOX */
+form div:first-of-type {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+    margin-bottom: 30px;
+}
+
+form input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+form div:first-of-type label {
+    margin: 0;
+}
+
+/* BOTÕES */
+form div:last-of-type {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+button {
+    padding: 12px 20px;
+    border: 1px solid #ed3917;
+    border-radius: 6px;
+    background-color: white;
+    color: #ed3917;
+    cursor: pointer;
+}
+
+button:last-child {
+    background-color: #ed3917;
+    color: white;
+}
+
+/* PAINEL LATERAL */
+main::after {
+    content: "";
+    display: block;
+    flex: 1;
+    background-color: #263da5;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+@media (max-width: 700px) {
+    body {
+        padding: 15px;
+    }
+
+    main {
+        min-height: auto;
+    }
+
+    .formulario {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    main::after {
+        display: none;
+    }
+}
