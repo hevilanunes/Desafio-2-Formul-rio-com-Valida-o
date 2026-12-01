@@ -1,3 +1,5 @@
+
+/* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
@@ -10,6 +12,7 @@ body {
     padding: 30px;
 }
 
+/* ÁREA PRINCIPAL */
 main {
     display: flex;
     max-width: 1000px;
@@ -18,6 +21,7 @@ main {
     background-color: white;
 }
 
+/* FORMULÁRIO */
 .formulario {
     width: 50%;
     padding: 45px 40px;
@@ -30,13 +34,20 @@ h1 {
     margin-bottom: 10px;
 }
 
-p {
+.formulario p {
     font-size: 13px;
     color: #666666;
     line-height: 1.5;
     margin-bottom: 30px;
 }
 
+h2 {
+    font-size: 13px;
+    color: #292929;
+    margin-bottom: 18px;
+}
+
+/* CAMPOS */
 form {
     display: flex;
     flex-direction: column;
@@ -66,22 +77,26 @@ form select:focus {
     border-color: #263da5;
 }
 
-form div:first-of-type {
+/* TERMOS */
+.termos {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
+    gap: 8px;
     margin-top: 12px;
     margin-bottom: 30px;
 }
 
-form input[type="checkbox"] {
-    margin-right: 8px;
+.termos input {
+    margin-top: 2px;
 }
 
-form div:first-of-type label {
+.termos label {
+    line-height: 1.5;
     margin: 0;
 }
 
-form div:last-of-type {
+/* BOTÕES */
+.botoes {
     display: flex;
     justify-content: flex-end;
     gap: 12px;
@@ -96,18 +111,41 @@ button {
     cursor: pointer;
 }
 
-button:last-child {
+.botoes button:last-child {
     background-color: #ed3917;
     color: white;
 }
 
-main::after {
-    content: "";
-    display: block;
-    flex: 1;
+/* PAINEL LATERAL */
+.painel-lateral {
+    width: 50%;
     background-color: #263da5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
 }
 
+.painel-lateral > img {
+    width: 100%;
+    max-width: 380px;
+    object-fit: contain;
+}
+
+.logo {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.logo img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MENSAGENS DE ERRO */
 .campo-erro {
     border-color: #ed3917 !important;
     background-color: #fff6f5 !important;
@@ -129,7 +167,7 @@ main::after {
     line-height: 1.3;
 }
 
-/* Modal pop-up */
+/* MODAL */
 .modal-overlay {
     position: fixed;
     inset: 0;
@@ -179,21 +217,28 @@ main::after {
     font-weight: bold;
 }
 
+/* CELULARES */
 @media (max-width: 700px) {
+
     body {
         padding: 15px;
     }
 
     main {
+        flex-direction: column;
         min-height: auto;
     }
 
-    .formulario {
+    .formulario,
+    .painel-lateral {
         width: 100%;
+    }
+
+    .formulario {
         padding: 30px 20px;
     }
 
-    main::after {
-        display: none;
+    .painel-lateral {
+        min-height: 300px;
     }
 }
